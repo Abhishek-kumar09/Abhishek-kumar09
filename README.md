@@ -17,20 +17,7 @@ Plan:
   Linux Foundation / CNCF mentee at OpenEBS, Google Summer of Code mentor.
 </pre>
 
-<pre>
-<b>abhishek@github</b>:<b>~</b>$ ls -la ~/journey --sort=time
-total 10
-drwxr-xr-x  2025–26  <a href="https://getcyborg.ai/">cyborg-ai/</a>    Founding &amp; Infra Engineer  double digits → $250K ARR, 100% uptime
-drwxr-xr-x  2023–24  <a href="https://getcreatr.com/">creatr/</a>       Co-founder &amp; CTO           $1.2M raised · 3 launches · 80k+ users
-drwxr-xr-x  2022–23  <a href="https://github.com/meshery/meshery">meshery/</a>      SWE · Layer5               built &amp; shipped MeshMap · Intel tooling
-drwxr-xr-x  2021–22  <a href="https://mentorship.lfx.linuxfoundation.org/project/64e3add3-060b-4ffa-9408-1289e2f2fdc5">openebs/</a>      LFX Mentee · CNCF          openebsctl: upgrade jobs, all CAS types
-drwxr-xr-x  2021     <a href="https://summerofcode.withgoogle.com/archive/2021/organizations/5722851356704768">gsoc/</a>         GSoC Mentor · JBoss        2 students · education platform + app
-drwxr-xr-x  2021     <a href="https://fellowship.mlh.io/">mlh/</a>          MLH Fellow · Explorer      12 weeks, a new product every two
-drwxr-xr-x  2020–21  <a href="https://www.youtube.com/c/CodeforCause">codeforcause/</a> SWE &amp; Mentor               500+ students · podcasts with OSS orgs
-drwxr-xr-x  2020–21  <a href="https://github.com/checkstyle/checkstyle">checkstyle/</a>   Open-source Developer      rewrote Indentation · used by millions
-drwxr-xr-x  2019–20  <a href="https://github.com/Abhishek-kumar09/Segura">segura/</a>       Flutter Developer          client + server for a luggage service
-lrwxrwxrwx  2018–22  mait-delhi -&gt; B.Tech, Computer Science · MAIT Delhi
-</pre>
+
 
 <pre>
 <b>abhishek@github</b>:<b>~</b>$ cat ~/journey/creatr/investors
