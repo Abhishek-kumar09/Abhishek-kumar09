@@ -62,7 +62,6 @@ machine linkedin.com        login <a href="https://www.linkedin.com/in/abhishek-
 machine x.com               login <a href="https://twitter.com/Abhi_dev_dude">Abhi_dev_dude</a>           
 machine producthunt.com     login <a href="https://www.producthunt.com/@abhishek1909">abhishek1909</a>            # 3 launches
 machine stackoverflow.com   login <a href="https://stackoverflow.com/users/11966205/aks">aks</a>                     # users/11966205
-machine youtube.com         login <a href="https://www.youtube.com/c/CodeforCause">CodeforCause</a>            # live podcasts with open-source orgs
 machine mail                login <a href="mailto:abhimait1909@gmail.com">abhimait1909@gmail.com</a>  # the fastest route
 </pre>
 
